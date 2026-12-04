@@ -46,7 +46,7 @@ The solution is designed for modern .NET development and leverages the latest fe
 
 ## Improvements
 
-- **Unified .NET 10 Target:** All projects have been upgraded to target for consistency and access to the latest language/runtime features.  
+- **Unified .NET Target:** All projects have been upgraded to latest framework for consistency and access to the latest language/runtime features.  
 - **Modern Package Versions:** All NuGet dependencies are updated to their latest stable versions.  
 - **Cross-Framework Testing:** The solution demonstrates how to use multiple test frameworks side-by-side, aiding comparison and migration.  
 - **BDD Integration:** SpecFlow is included for teams adopting BDD practices.  
