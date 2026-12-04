@@ -18,7 +18,7 @@ BulkLoading demonstrates the performance difference between inserting data into 
 
 ## Prerequisites
 
-- .NET 10 SDK
+- .NET 11 runtime installed on your machine
 - SQL Server instance accessible from your machine
 
 ## NugGet Packages
